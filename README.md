@@ -29,16 +29,6 @@ I'm a **Computer Science and Information Technology** student at **KLH Universit
 
 ---
 
-### Featured Projects
-
-| Project | Description |
-| :--- | :--- |
-| **[Pixel Check](#)** | An image forensics project focused on detecting image manipulation and AI-generated or manipulated visual content. |
-| **[SignatureFlow AI](#)** | An intelligent document analysis system designed to identify signature areas and support contactless signature placement. |
-| **[Linux File System Explorer](#)** | A systems-level project exploring file operations and filesystem concepts using C and POSIX APIs. |
-| **[Disaster Alert & Community Response System](#)** | A database-driven application designed to connect citizens, volunteers, and administrators during emergency situations. |
-
----
 
 ### Currently Working On
 
