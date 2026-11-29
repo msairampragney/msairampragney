@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/header.svg" alt="Sai Ram Pragney Murikipudi" width="100%" />
+  <img src="./github_header.svg" alt="Sai Ram Pragney Murikipudi" width="100%" />
 </div>
 
 <br />
@@ -64,5 +64,5 @@ I'm a **Computer Science and Information Technology** student at **KLH Universit
 <br />
 
 <div align="center">
-  <img src="./assets/footer.svg" alt="Understand the fundamentals. Build with purpose. Improve through engineering." width="100%" />
+  <img src="./github_footer.svg" alt="Understand the fundamentals. Build with purpose. Improve through engineering." width="100%" />
 </div>
