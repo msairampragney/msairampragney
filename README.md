@@ -29,14 +29,32 @@ I'm a **Computer Science and Information Technology** student at **KLH Universit
 
 ---
 
-
 ### Currently Working On
 
 - Strengthening Python and Data Structures & Algorithms (DSA).
 - Improving problem-solving and algorithmic thinking.
 - Deepening my understanding of operating systems, databases, and computer networks.
-- Building technically meaningful projects.
+- Building technically meaningful projects like [`python-fundamentals`](https://github.com/YOUR-USERNAME/python-fundamentals).
 - Exploring open-source contributions.
+
+---
+
+### GitHub Metrics & Activity
+
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&bg_color=0a1630&border_color=1e293b&title_color=38bdf8&icon_color=38bdf8&text_color=e2e8f0" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&bg_color=0a1630&border_color=1e293b&title_color=38bdf8&text_color=e2e8f0" alt="Top Languages" />
+</div>
+
+<br />
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR-USERNAME/YOUR-USERNAME/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YOUR-USERNAME/YOUR-USERNAME/output/github-snake.svg" />
+    <img alt="github-snake" src="https://raw.githubusercontent.com/YOUR-USERNAME/YOUR-USERNAME/output/github-snake.svg" />
+  </picture>
+</div>
 
 ---
 
