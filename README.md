@@ -6,7 +6,7 @@
 
 ### About Me
 
-I'm a **Computer Science and Informatin Technology** student at **KLH University, Hyderabad**, interested in building practical software and understanding the engineering behind it. My focus is on strengthening computer science fundamentals, developing problem-solving skills, and building projects that solve real problems.
+I'm a **Computer Science and Information Technology** student at **KLH University, Hyderabad**, interested in building practical software and understanding the engineering behind it. My focus is on strengthening computer science fundamentals, developing problem-solving skills, and building projects that solve real problems.
 
 **Core Interests**
 - Software Engineering & Backend Development
