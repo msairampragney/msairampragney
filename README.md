@@ -4,7 +4,7 @@
 
 <br />
 
-### bout Me
+### About Me
 
 I'm a **Computer Science and Information Technology** student at **KLH University, Hyderabad**, interested in building practical software and understanding the engineering behind it. My focus is on strengthening computer science fundamentals, developing problem-solving skills, and building projects that solve real problems.
 
